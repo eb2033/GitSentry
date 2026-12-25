@@ -10,5 +10,9 @@ This project is split across two repositories:
 - **[Baseline Application Repository](https://github.com/eb2033/GitSentry-Baseline-Application)**
   - Application source code, Dockerfile, and tests.
 
-- **[Infrastructure & GitOps Repository](https://github.com/eb2033/GitSentry-IaC)**
+- **[Hardened Infrastructure Repository](https://github.com/eb2033/GitSentry-Hardened-IaC)**
+- **[Baseline Infrastructure Repository](https://github.com/eb2033/GitSentry-Baseline-IaC)**
   - Terraform infrastructure, Kubernetes manifests, and GitOps configuration.
+
+-  **[Test Compromised Action](https://github.com/eb2033/GitSentry-test-action)**
+  - An example compromised action that aims to collect secrets that aren't detected at every job on the CI layers.
